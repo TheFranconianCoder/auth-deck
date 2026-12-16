@@ -1,4 +1,12 @@
-# AuthDeck
+<h1 align="center">AuthDeck</h1>
+
+<p align="center"><em>A lightweight local OAuth 2.0 token proxy for API clients.</em></p>
+
+<p align="center">
+  <a href="https://go.dev"><img src="https://img.shields.io/badge/Go-1.27-00ADD8?logo=go&logoColor=white" alt="Go 1.27"></a>
+  <a href="https://github.com/charmbracelet/bubbletea"><img src="https://img.shields.io/badge/Bubble%20Tea-TUI-FF75B7" alt="Bubble Tea"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MPL--2.0-blue" alt="MPL-2.0"></a>
+</p>
 
 A lightweight OAuth 2.0 local token proxy that acts as a bridge between API clients and multiple external identity
 providers. AuthDeck presents itself as a single OAuth2 endpoint, so tools never need to know which provider issues a
