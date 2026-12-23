@@ -1,6 +1,7 @@
 package state
 
 import (
+	"crypto/rand"
 	"fmt"
 	"sync/atomic"
 
@@ -43,4 +44,10 @@ var idCounter atomic.Int64
 // NewID returns a process-unique identifier.
 func NewID() string {
 	return fmt.Sprintf("%d", idCounter.Add(1))
+}
+
+// NewAuthState returns a high-entropy OAuth state value. Identity providers
+// such as Pocket ID/Fosite reject short state parameters.
+func NewAuthState() string {
+	return rand.Text()
 }

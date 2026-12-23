@@ -255,7 +255,7 @@ func (s *TokenService) authorizeInteractive(ctx context.Context, p *entities.Pro
 		return nil, fmt.Errorf("%w: auth_url not configured for provider %q", ErrProviderConfig, p.Name)
 	}
 
-	stateID := state.NewID()
+	stateID := state.NewAuthState()
 	redirectURI := p.RedirectURI
 	if redirectURI == "" {
 		redirectURI = defaultRedirectURI
